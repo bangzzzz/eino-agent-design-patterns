@@ -1,2 +1,1 @@
-Implementation of <Agentic Design Patterns> using 
-https://github.com/cloudwego/eino
+Implementation of <Agentic Design Patterns> using CloudWeGo/Eino
